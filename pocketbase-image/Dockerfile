@@ -1,4 +1,4 @@
-FROM alpine:3.24 AS downloader
+FROM alpine:3.25 AS downloader
 
 ARG PB_VERSION=0.40.5
 ARG PB_ARCH=amd64
@@ -15,7 +15,7 @@ RUN set -eux; \
     unzip "${archive}"; \
     install -m 0755 pocketbase /usr/local/bin/pocketbase
 
-FROM alpine:3.24
+FROM alpine:3.25
 
 RUN apk upgrade --no-cache \
     && apk add --no-cache ca-certificates tzdata
