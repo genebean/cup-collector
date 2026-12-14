@@ -15,5 +15,5 @@ pkgs.writeShellScriptBin "cc-pocketid-serve" ''
     -e APP_URL=http://localhost:1411 \
     -e ENCRYPTION_KEY="$ENCRYPTION_KEY" \
     -v "$PROJ_ROOT/pocketid/data:/app/data:Z" \
-    ghcr.io/pocket-id/pocket-id:v2
+    ghcr.io/pocket-id/pocket-id:v3
 ''
